@@ -10,7 +10,7 @@
 </p>
 
 <p>
-  <a href="https://SEU-PORTFOLIO.pages.dev">
+  <a href="https://rvn-sh.pages.dev">
     <img src="https://img.shields.io/badge/portfólio-0d1117?style=flat-square&logo=cloudflarepages&logoColor=38BDF8" alt="Portfólio" />
   </a>
   <a href="https://www.linkedin.com/in/rian-fernandes-novais/">
@@ -43,7 +43,7 @@ Atuo no desenvolvimento e manutenção de sistemas internos em produção — da
 
 ---
 
-### atividade & estatísticas
+### atividade
 
 <div align="center">
   <!-- Animação da cobrinha comendo o gráfico de contribuições (gerada automaticamente pela Action em .github/workflows/snake.yml) -->
@@ -52,11 +52,4 @@ Atuo no desenvolvimento e manutenção de sistemas internos em produção — da
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rvn-sh/rvn-sh/output/github-contribution-grid-snake.svg" />
     <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/rvn-sh/rvn-sh/output/github-contribution-grid-snake-dark.svg" />
   </picture>
-</div>
-
-<br />
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=rvn-sh&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rvn-sh&layout=compact&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="Top Languages" />
 </div>
